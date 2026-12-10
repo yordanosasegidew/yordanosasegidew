@@ -4,7 +4,7 @@
 
 # Yordanos Asegidew
 
-> Frontend or full-stack engineer
+# Software Engineer 
 
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=yordanosasegidew"><img src="https://www.gitskins.com/api/section/hero?username=yordanosasegidew&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153949363%3Fu%3D4ccdfabe9608ab51c74e137702092ce23c172ff4%26v%3D4" alt="yordanosasegidew hero visual" /></a>
