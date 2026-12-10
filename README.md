@@ -1,21 +1,54 @@
+## Code, curiosity & accessibility
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=yordanosasegidew&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=yordanosasegidew&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=yordanosasegidew&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<div align="center">
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=yordanosasegidew&theme=default_repocard&no-frame=false&no-bg=false&margin-w=4)
+# Yordanos Asegidew
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=light)
+> Frontend or full-stack engineer
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=yordanosasegidew&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=yordanosasegidew"><img src="https://www.gitskins.com/api/section/hero?username=yordanosasegidew&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153949363%3Fu%3D4ccdfabe9608ab51c74e137702092ce23c172ff4%26v%3D4" alt="yordanosasegidew hero visual" /></a>
+</p>
 
----
-[![](https://visitcount.itsvg.in/api?id=yordanosasegidew&icon=4&color=2)](https://visitcount.itsvg.in)
+</div>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## What I’m exploring
+
+Building useful things and learning in public.
+
+- 📍 Based in **Ethiopia A.A**
+- 👥 **2** followers · **3** following
+
+## Projects in practice
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=yordanosasegidew&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153949363%3Fu%3D4ccdfabe9608ab51c74e137702092ce23c172ff4%26v%3D4" alt="yordanosasegidew projects visual" />
+</p>
+
+## Languages & tools
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=yordanosasegidew&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153949363%3Fu%3D4ccdfabe9608ab51c74e137702092ce23c172ff4%26v%3D4" alt="yordanosasegidew stack visual" />
+</p>
+
+## GitHub at a glance
+
+<table>
+<tr><td align="center"><b>4</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>94</b><br/><sub>contributions</sub></td></tr>
+</table>
+
+## Contribution calendar
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=yordanosasegidew&theme=github-dark" alt="yordanosasegidew contribution activity" />
+</p>
+
+## Find me on GitHub
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=yordanosasegidew&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153949363%3Fu%3D4ccdfabe9608ab51c74e137702092ce23c172ff4%26v%3D4" alt="yordanosasegidew social visual" />
+</p>
+
+<a href="https://github.com/yordanosasegidew">GitHub</a>
+
+<p align="center"><sub>Yordanos Asegidew · <a href="https://www.gitskins.com/readme-generator?template=community-lunar-lab-3v0x">Lunar Lab</a> template by <a href="https://www.gitskins.com/creators/lunadebugs">@lunadebugs</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=indie-hacker">Indie Hacker</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=yordanosasegidew">GitSkins</a></sub></p>
