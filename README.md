@@ -1,8 +1,10 @@
-## Code, curiosity & accessibility
+
 
 <div align="center">
 
 # Yordanos Asegidew
+
+### Code, curiosity & accessibility
 
 # Software Engineer | Full-Stack Developer 
 
