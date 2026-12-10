@@ -50,5 +50,3 @@ Building useful things and learning in public.
 </p>
 
 <a href="https://github.com/yordanosasegidew">GitHub</a>
-
-<p align="center"><sub>Yordanos Asegidew · <a href="https://www.gitskins.com/readme-generator?template=community-lunar-lab-3v0x">Lunar Lab</a> template by <a href="https://www.gitskins.com/creators/lunadebugs">@lunadebugs</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=indie-hacker">Indie Hacker</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=yordanosasegidew">GitSkins</a></sub></p>
